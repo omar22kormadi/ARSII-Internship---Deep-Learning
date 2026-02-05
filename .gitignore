@@ -1,0 +1,4 @@
+final_lung_nodule_model.pth
+__pycache__/
+LIDC-IDRI/
+LIDC_PNG_LABELED/
